@@ -1,4 +1,7 @@
+
+
 # Travel_Planner.com 
+![Travel Planner Screenshot](https://github.com/vishalgwu/Travel_Planner.com/blob/main/Screenshot%202025-08-18%20011647.png)
 
 
 # AI-Powered Budget-Aware Travel Planner -- (Streamlit App)
