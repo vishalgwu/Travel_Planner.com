@@ -1,4 +1,7 @@
+
+
 # Travel_Planner.com 
+![Travel Planner Screenshot](https://github.com/vishalgwu/Travel_Planner.com/blob/main/Screenshot%202025-08-18%20011647.png)
 
 
 # AI-Powered Budget-Aware Travel Planner -- (Streamlit App)
@@ -32,7 +35,7 @@
 ## 🛠 Tech Stack
 - **Python 3.10+**
 - **Streamlit**
-- **OpenAI GPT-4 / GPT-3.5-turbo**
+- **OpenAI GPT-4 ,Gemini ai 2.5 pro, Open ai, Mistral and LLaMa**
 - **LangChain + LangGraph**
 - **RapidAPI** (Flights + Hotels)
 - Libraries: `requests`, `pydantic`, `dotenv`, `dateutil`
@@ -44,7 +47,7 @@
 ```bash
 # Clone the repo
 git clone https://github.com/your-username/travel_planner.git
-cd travel-planner
+cd Travel_Planner.com
 
 # Create virtual environment
 python -m venv venv
@@ -52,4 +55,11 @@ source venv/bin/activate   # On Windows: venv\Scripts\activate
 
 # Install dependencies
 pip install -r requirements.txt
+
+# Run python file
+ python travel_final.py
+
+# Run streamlit python file
+ streamlit run str1.py
+ streamlit run str2.py  
 
