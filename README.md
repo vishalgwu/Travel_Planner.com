@@ -56,3 +56,10 @@ source venv/bin/activate   # On Windows: venv\Scripts\activate
 # Install dependencies
 pip install -r requirements.txt
 
+# Run python file
+ python travel_final.py
+
+# Run streamlit python file
+ streamlit run str1.py
+ streamlit run str2.py  
+
