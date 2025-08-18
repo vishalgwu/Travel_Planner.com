@@ -47,7 +47,7 @@
 ```bash
 # Clone the repo
 git clone https://github.com/your-username/travel_planner.git
-cd travel-planner
+cd Travel_Planner.com
 
 # Create virtual environment
 python -m venv venv
