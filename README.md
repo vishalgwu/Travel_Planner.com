@@ -32,7 +32,7 @@
 ## 🛠 Tech Stack
 - **Python 3.10+**
 - **Streamlit**
-- **OpenAI GPT-4 / GPT-3.5-turbo**
+- **OpenAI GPT-4 ,Gemini ai 2.5 pro, Open ai, Mistral and LLaMa**
 - **LangChain + LangGraph**
 - **RapidAPI** (Flights + Hotels)
 - Libraries: `requests`, `pydantic`, `dotenv`, `dateutil`
