@@ -6,8 +6,7 @@
 
 # AI-Powered Budget-Aware Travel Planner -- (Streamlit App)
 
-🌍 An intelligent travel planning assistant that uses **LLMs (gemini ai 2.5 pro, open ai, Mistral and LLaMa )** + **RapidAPI** to generate  flights, and **Gooogle** **SerPiAPi** for  hotels search .***LLM's*** for the  packing lists, and budget breakdowns — all inside a clean 
-Designed an async 5-agent graph that decomposes prompts, runs parallel API calls with retry logic, and synthesizes structured markdown at  1.8s end-to-end latency.
+🌍 An intelligent travel planning assistant that uses **LLMs (OpenAI and others)** + **RapidAPI** to search flights, and **Google** **SerpAPI** for  hotels search .***LLM's*** for the  packing lists, and budget breakdowns — all inside a clean 
 **Streamlit** app.
 
 ---
